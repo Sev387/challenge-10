@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  color: #1f1f1f;
+  background-color: antiquewhite;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.container{
+    background-color: rgb(255, 255, 255);
+    margin: 100px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.navi{
+margin: 20px;
+}
+nav ul {
+    list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+.topsection{
+  display: flex;
+  flex-direction: row;
+}
+.stgrid{
+    max-width: 800px;
+    margin: 50px;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(2,250px);
+    gap: 10px;
+}
+
+.box1{
+    background-image: url(pics/abstract-modern-futuristic-3d-website-background-free-image.webp);
+    grid-column: 1/3;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.box2{
+  display: flex;
+  flex-direction: column;
+}
+
+.BUT{
+  background-color: #d56305; /* Green */
+  border: none;
+  color: rgb(0, 0, 0);
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.BUT:hover {
+  background-color: #520808; /* Green */
+  color: white;
+}
+
+
+.DARKBLU{
+  background-color: rgb(2, 9, 71);
+  width: 300px;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  grid-template-rows: repeat(3,1fr);
+  gap: 20px;
+}
+
+
+.lowsection{
+  margin: 50px;
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: repeat(1,1fr);
+}
+
+.tiny1{
+  display: grid;
+  grid-template-columns: repeat(2,200px);
+  grid-template-rows: repeat(1,1fr);
+  gap: 10px;
+  border-radius: 20px;
+}
+
+.lowsection h1{
+  color: #520808;
+  border-radius: 20px;
+}
